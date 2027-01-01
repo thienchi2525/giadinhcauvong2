@@ -1128,6 +1128,34 @@
       "name": "emoji_36",
       "keywords": "emoji",
       "hash": "4b9223e245b6"
+    },
+    {
+      "id": "01",
+      "file": "01.png",
+      "name": "01",
+      "keywords": "",
+      "hash": "b97249594814"
+    },
+    {
+      "id": "02",
+      "file": "02.png",
+      "name": "02",
+      "keywords": "",
+      "hash": "1b0bb0b265a8"
+    },
+    {
+      "id": "03",
+      "file": "03.gif",
+      "name": "03",
+      "keywords": "",
+      "hash": "2bcb979569c1"
+    },
+    {
+      "id": "04",
+      "file": "04.gif",
+      "name": "04",
+      "keywords": "",
+      "hash": "98fa062062c4"
     }
   ]
 }
