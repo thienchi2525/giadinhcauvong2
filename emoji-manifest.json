@@ -1156,6 +1156,69 @@
       "name": "04",
       "keywords": "",
       "hash": "98fa062062c4"
+    },
+    {
+      "id": "05",
+      "file": "05.gif",
+      "name": "05",
+      "keywords": "",
+      "hash": "78aaf566dcc0"
+    },
+    {
+      "id": "06",
+      "file": "06.png",
+      "name": "06",
+      "keywords": "",
+      "hash": "d2e831042ac7"
+    },
+    {
+      "id": "07",
+      "file": "07.gif",
+      "name": "07",
+      "keywords": "",
+      "hash": "bfc91e5b1b37"
+    },
+    {
+      "id": "08",
+      "file": "08.png",
+      "name": "08",
+      "keywords": "",
+      "hash": "7409bf6546ff"
+    },
+    {
+      "id": "capoo_blush_1",
+      "file": "capoo_blush (1).gif",
+      "name": "capoo_blush (1)",
+      "keywords": "capoo blush đỏ mặt ngại",
+      "hash": "5dd9d2f57493"
+    },
+    {
+      "id": "capoo_pet",
+      "file": "capoo_pet.gif",
+      "name": "capoo_pet",
+      "keywords": "capoo pet",
+      "hash": "49a70cf5c0b8"
+    },
+    {
+      "id": "capoo_shy",
+      "file": "capoo_shy.gif",
+      "name": "capoo_shy",
+      "keywords": "capoo shy ngại ngùng",
+      "hash": "0837f787f2b6"
+    },
+    {
+      "id": "capoomeditiate",
+      "file": "capoomeditiate.gif",
+      "name": "capoomeditiate",
+      "keywords": "capoomeditiate",
+      "hash": "ab33b5ab3930"
+    },
+    {
+      "id": "zcapoomadangry",
+      "file": "zCapooMadAngry.gif",
+      "name": "zCapooMadAngry",
+      "keywords": "z capoo mad giận angry tức",
+      "hash": "7f755bb11c2f"
     }
   ]
 }
